@@ -1,0 +1,46 @@
+ body{
+        background-color:  #020024;
+       background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+ }
+
+input{
+               font-family:'Courier New', Courier, monospace;
+                width: 380px;
+                height: 30px;
+                border-radius: 5px;  
+                text-align: center;
+               
+        }
+        button{
+                background: palegreen;
+                font-family:'Courier New', Courier, monospace;
+                width: 91px;
+                height: 37px;
+                border-radius: 5px;
+        }
+        button:hover{
+                background: rgba(152, 251, 152, 0.521);
+        }
+        .todo-Container{
+
+                margin: auto;
+                padding: 40px;
+                width: 700px;
+                height: 500px;
+        }
+
+        .output{
+                color: white;
+                display: grid;
+                padding-left: 50px;
+                font-size: 20px;
+                font-family: sans-serif;
+        }
+
+        #span{
+                font-weight: 200;
+                margin-top: 30px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+        }
